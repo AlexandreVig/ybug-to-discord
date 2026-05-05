@@ -1,0 +1,14 @@
+{
+  "routes": {
+    "acme-prod": {
+      "name": "Acme — production",
+      "secret": "REPLACE_ME_WITH_A_RANDOM_STRING_OF_AT_LEAST_32_CHARS_AAAAAAAA",
+      "discordWebhookUrl": "https://discord.com/api/webhooks/000000000000000000/aaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "acme-staging": {
+      "name": "Acme — staging",
+      "secret": "ANOTHER_RANDOM_SECRET_OF_AT_LEAST_32_CHARS_BBBBBBBBB",
+      "discordWebhookUrl": "https://discord.com/api/webhooks/000000000000000000/bbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  }
+}

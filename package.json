@@ -1,0 +1,27 @@
+{
+  "name": "ybug-to-discord",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stateless webhook bridge that forwards Ybug feedback reports to Discord channels as rich embeds.",
+  "license": "MIT",
+  "author": "Alexandre Vigneau <alexandre.vigneau@epitech.eu>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexandreVig/ybug-to-discord.git"
+  },
+  "homepage": "https://github.com/AlexandreVig/ybug-to-discord",
+  "bugs": {
+    "url": "https://github.com/AlexandreVig/ybug-to-discord/issues"
+  },
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch run src/server.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}

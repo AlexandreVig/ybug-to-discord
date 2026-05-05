@@ -1,0 +1,9 @@
+node_modules
+bun.lockb
+# bun.lock (text format) is committed for reproducible installs
+config.json
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
